@@ -89,9 +89,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openexchangerates Agentic Access](https://apis.io/agentic-access/openexchangerates/openexchangerates-agentic-access/)
+- [Open Exchange Rates Agentic Access](https://apis.io/agentic-access/openexchangerates/openexchangerates-agentic-access/)
 
-#### JSON Schema (4)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
@@ -99,12 +99,19 @@ The data models the API reads and writes.
 - [CurrenciesResponse](https://apis.io/schemas/openexchangerates/currencies-response/)
 - [ExchangeRatesResponse](https://apis.io/schemas/openexchangerates/exchange-rates-response/)
 - [OHLCResponse](https://apis.io/schemas/openexchangerates/ohlc-response/)
+- [ConvertResponse](https://apis.io/schemas/openexchangerates/openexchangerates-convert-response/)
+- [CurrenciesResponse](https://apis.io/schemas/openexchangerates/openexchangerates-currencies-response/)
+- [ExchangeRatesResponse](https://apis.io/schemas/openexchangerates/openexchangerates-exchange-rates-response/)
+- [OHLCResponse](https://apis.io/schemas/openexchangerates/openexchangerates-ohlcresponse/)
+- [TimeSeriesResponse](https://apis.io/schemas/openexchangerates/openexchangerates-time-series-response/)
+- [UsageResponse](https://apis.io/schemas/openexchangerates/openexchangerates-usage-response/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Open Exchange Rates Context](https://apis.io/jsonld/openexchangerates/open-exchange-rates/)
+- [Openexchangerates Context](https://apis.io/jsonld/openexchangerates/openexchangerates-context/)
 
 #### Examples (4)
 
@@ -135,36 +142,38 @@ Postman and Open Collection request collections.
 - [Open Exchange Rates Convert Time Series API](https://apis.io/collections/openexchangerates/postman-openexchangerates-time-series-api/)
 - [Open Exchange Rates Convert Usage API](https://apis.io/collections/openexchangerates/postman-openexchangerates-usage-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Open Exchange Rates — jsonschema rules](https://apis.io/rules/openexchangerates/openexchangerates-jsonschema-spectral-rules/)
+- [Open Exchange Rates API Rules](https://apis.io/rules/openexchangerates/openexchangerates-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openexchangerates Authentication](https://apis.io/security/openexchangerates/openexchangerates-authentication/)
-- [Openexchangerates Domain Security](https://apis.io/security/openexchangerates/openexchangerates-domain-security/)
+- [Open Exchange Rates Authentication](https://apis.io/security/openexchangerates/openexchangerates-authentication/)
+- [Open Exchange Rates Domain Security](https://apis.io/security/openexchangerates/openexchangerates-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Openexchangerates Plans Pricing](https://apis.io/plans/openexchangerates/openexchangerates-plans-pricing/)
+- [Open Exchange Rates Plans Pricing](https://apis.io/plans/openexchangerates/openexchangerates-plans-pricing/)
+- [Open Exchange Rates Price Estimates](https://apis.io/plans/openexchangerates/openexchangerates-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openexchangerates Rate Limits](https://apis.io/rate-limits/openexchangerates/openexchangerates-rate-limits/)
+- [Open Exchange Rates Rate Limits](https://apis.io/rate-limits/openexchangerates/openexchangerates-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openexchangerates Finops](https://apis.io/finops/openexchangerates/openexchangerates-finops/)
+- [Open Exchange Rates Finops](https://apis.io/finops/openexchangerates/openexchangerates-finops/)
 
 ## Where to find this API
 
@@ -181,18 +190,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 55.1 |
+| Contract quality | 61.1 |
 | Contract governance | 9.8 |
-| Operational transparency | 26.3 |
-| Developer ergonomics | 31.0 |
-| Access clarity | 39.5 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 34.5 |
+| Access clarity | 70.2 |
 
-**Agent readiness 28.4** — agent-aware
+**Agent readiness 34.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -202,7 +211,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -217,8 +226,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openexchangerates/](https://apis.io/providers/openexchangerates/).
 
